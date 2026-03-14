@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --bg-color: #191919;
+            --card-bg: #202020;
+            --text-main: #ffffff;
+            --text-dim: #9b9b9b;
+            --accent-purple: #9a6aff;
+            --accent-blue: #529cca;
+            --accent-green: #6bab5d;
+            --accent-gold: #d9b000;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, "Apple Color Emoji", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 { font-size: 2.5rem; margin: 0; }
+        h2 { font-size: 1.2rem; color: var(--text-dim); font-weight: 400; margin-top: 5px; }
+
+        .callout {
+            background: rgba(154, 106, 255, 0.1);
+            border-left: 4px solid var(--accent-purple);
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .category-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            transition: transform 0.2s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-purple);
+        }
+
+        .category-title {
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .emoji { margin-right: 10px; }
+
+        .book-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .book-item {
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.95rem;
+            color: #e0e0e0;
+        }
+
+        .book-item:last-child { border-bottom: none; }
+
+        .rotation-section {
+            margin-top: 40px;
+            background: #252525;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .flow-step {
+            display: inline-block;
+            background: var(--bg-color);
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 1px solid var(--accent-blue);
+            margin: 5px;
+            font-weight: 500;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.03);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px dashed var(--border);
+        }
+
+        .stat-num { font-size: 1.5rem; font-weight: bold; display: block; color: var(--accent-gold); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🌙 Chelsea’s Reading Universe</h1>
+        <h2>A Master TBR Map & Strategic Ecosystem</h2>
+    </div>
+
+    <div class="callout">
+        This shelf forms a perfect ecosystem. To avoid burnout, rotate between heavy "Writer Brain" books and high-velocity "Cozy" or "Graphic" picks.
+    </div>
+
+    <div class="grid">
+        <div class="category-card">
+            <div class="category-title"><span class="emoji">🍵</span> Cozy & Comfort</div>
+            <div class="book-list">
+                <div class="book-item">Legends and Lattes</div>
+                <div class="book-item">Can't Spell Treason Without Tea</div>
+                <div class="book-item">The Spellshop</div>
+                <div class="book-item">The Very Secret Society of Irregular Witches</div>
+                <div class="book-item">House in the Cerulean Sea (Sequel)</div>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title"><span class="emoji">🧠</span> Literary & Memoir</div>
+            <div class="book-list">
+                <div class="book-item">Demon Copperhead</div>
+                <div class="book-item">Friday Black</div>
+                <div class="book-item">Milk Blood Heat</div>
+                <div class="book-item">Salt Slow</div>
+                <div class="book-item">I'm Still Here</div>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title"><span class="emoji">🌙</span> Weird Speculative</div>
+            <div class="book-list">
+                <div class="book-item">I Who Have Never Known Men</div>
+                <div class="book-item">The Intuitionist</div>
+                <div class="book-item">Poor Things</div>
+                <div class="book-item">The God of the Woods</div>
+                <div class="book-item">The Sirens</div>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title"><span class="emoji">⚔️</span> Fantasy & Escapism</div>
+            <div class="book-list">
+                <div class="book-item">Mistborn</div>
+                <div class="book-item">One Dark Window</div>
+                <div class="book-item">Legendborn / Bloodmarked</div>
+                <div class="book-item">Six of Crows</div>
+                <div class="book-item">Ninth House</div>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title"><span class="emoji">🏛</span> Classics & Myth</div>
+            <div class="book-list">
+                <div class="book-item">The Count of Monte Cristo</div>
+                <div class="book-item">Wuthering Heights</div>
+                <div class="book-item">Orlando</div>
+                <div class="book-item">The Women of Troy</div>
+                <div class="book-item">Psyche and Eros</div>
+            </div>
+        </div>
+
+        <div class="category-card">
+            <div class="category-title"><span class="emoji">🎨</span> Visual Momentum</div>
+            <div class="book-list">
+                <div class="book-item">Syllabus</div>
+                <div class="book-item">Saga Series</div>
+                <div class="book-item">Parable of the Sower (GN)</div>
+                <div class="book-item">Blue Is the Warmest Color</div>
+                <div class="book-item">The Many Deaths of Laila Starr</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="rotation-section">
+        <h3 style="margin-top:0;">🔄 The Ideal Rotation</h3>
+        <p style="color: var(--text-dim);">Follow this flow to keep your reading momentum high all year.</p>
+        <div class="flow-step">Literary</div> ➔ 
+        <div class="flow-step">Cozy</div> ➔ 
+        <div class="flow-step">Fantasy</div> ➔ 
+        <div class="flow-step">Graphic Novel</div> ➔ 
+        <div class="flow-step">Speculative</div> ➔ 
+        <div class="flow-step">Classic</div>
+    </div>
+
+    <div style="margin-top: 40px;">
+        <h3>📊 Path to 100 Books (Target Mix)</h3>
+        <div class="stats-grid">
+            <div class="stat-box"><span class="stat-num">40</span> Novels</div>
+            <div class="stat-box"><span class="stat-num">20</span> Fantasy</div>
+            <div class="stat-box"><span class="stat-num">20</span> Graphic Novels</div>
+            <div class="stat-box"><span class="stat-num">10</span> Classics</div>
+            <div class="stat-box"><span class="stat-num">10</span> Short Stories</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
